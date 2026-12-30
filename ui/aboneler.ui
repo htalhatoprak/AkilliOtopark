@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Aboneler</class>
+ <widget class="QWidget" name="Aboneler">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1036</width>
+    <height>851</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#Aboneler {
+    background-color: #F1F5F9;
+    font-family: &quot;Segoe UI&quot;;
+    color: #1E293B;
+}
+
+QLabel#labelBaslik {
+    color: #1E293B;
+    font-size: 22pt;
+    font-weight: bold;
+    padding: 10px 5px;
+}
+
+QFrame#frame {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+}
+
+QLabel {
+    color: #475569;
+    font-size: 10pt;
+    font-weight: 600;
+    background: transparent;
+    border: none;
+}
+
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    padding: 9px;
+    color: #1E293B;
+    font-size: 10pt;
+}
+
+QLineEdit:focus {
+    border: 1px solid #2563EB;
+}
+
+QComboBox {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    padding: 8px;
+    color: #1E293B;
+    font-size: 10pt;
+}
+
+QComboBox:focus {
+    border: 1px solid #2563EB;
+}
+
+QDateEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    padding: 8px;
+    color: #1E293B;
+    font-size: 10pt;
+}
+
+QDateEdit:focus {
+    border: 1px solid #2563EB;
+}
+
+QPushButton {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+QPushButton#btnAboneEkle {
+    background-color: #16A34A;
+}
+
+QPushButton#btnAboneEkle:hover {
+    background-color: #15803D;
+}
+
+QPushButton#btnAboneEkle:pressed {
+    background-color: #14532D;
+}
+
+QPushButton#btnAboneGuncelle {
+    background-color: #2563EB;
+}
+
+QPushButton#btnAboneGuncelle:hover {
+    background-color: #153d8d ;
+}
+
+QPushButton#btnAboneGuncelle:pressed {
+    background-color: #0f2d6a;
+}
+
+QPushButton#btnAboneYenile {
+    background-color: #0F766E;
+}
+
+QPushButton#btnAboneYenile:hover {
+    background-color: #115E59;
+}
+
+QPushButton#btnOdemeGecmisi {
+    background-color: #7C3AED;
+}
+
+QPushButton#btnOdemeGecmisi:hover {
+    background-color: #6D28D9;
+}
+
+QPushButton#btnAboneSil {
+    background-color: #DC2626;
+}
+
+QPushButton#btnAboneSil:hover {
+    background-color: #8b1818;
+}
+
+QPushButton#btnAboneSil:pressed {
+    background-color: #751414;
+}
+
+QPushButton#btnAboneTemizle {
+    background-color: #64748B;
+}
+
+QPushButton#btnAboneTemizle:hover {
+    background-color: #475569;
+}
+
+QPushButton#btnAboneTemizle:pressed {
+    background-color: #334155;
+}
+
+QPushButton:pressed {
+    padding-top: 11px;
+    padding-bottom: 9px;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <property name="spacing">
+      <number>5</number>
+     </property>
+     <item>
+      <widget class="QLabel" name="labelBaslik">
+       <property name="text">
+        <string>Abone Yönetimi</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="frame">
+       <property name="frameShape">
+        <enum>QFrame::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Raised</enum>
+       </property>
+       <layout class="QGridLayout" name="gridLayout_3">
+        <item row="0" column="0">
+         <layout class="QGridLayout" name="gridLayout_2">
+          <item row="2" column="0">
+           <widget class="QLineEdit" name="lineAdSoyad"/>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_2">
+            <property name="text">
+             <string>Ad Soyad</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_3">
+            <property name="text">
+             <string>Plaka</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="labelBaslangicTarihi">
+            <property name="text">
+             <string>Başlangıç Tarihi</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QLineEdit" name="lineTelefon"/>
+          </item>
+          <item row="6" column="1">
+           <widget class="QDateEdit" name="dateBitis">
+            <property name="enabled">
+             <bool>false</bool>
+            </property>
+            <property name="displayFormat">
+             <string>dd.MM.yyyy</string>
+            </property>
+            <property name="calendarPopup">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QComboBox" name="comboAbonelikTuru">
+            <item>
+             <property name="text">
+              <string>Abonelik Türü Seçiniz</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Aylık</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>3 Aylık</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>6 Aylık</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Yıllık</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QDateEdit" name="dateBaslangic">
+            <property name="displayFormat">
+             <string>dd.MM.yyyy</string>
+            </property>
+            <property name="calendarPopup">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLineEdit" name="linePlaka"/>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLabel" name="label_5">
+            <property name="text">
+             <string>Telefon</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QLabel" name="labelAbonelikTuru">
+            <property name="text">
+             <string>Abonelik Türü</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QLabel" name="labelBitisTarihi">
+            <property name="text">
+             <string>Bitiş Tarihi</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <layout class="QHBoxLayout" name="horizontalLayout">
+       <item>
+        <widget class="QPushButton" name="btnAboneEkle">
+         <property name="text">
+          <string>Ekle</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnAboneGuncelle">
+         <property name="text">
+          <string>Güncelle</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnAboneYenile">
+         <property name="text">
+          <string>Yenile</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnOdemeGecmisi">
+         <property name="text">
+          <string>Ödeme Geçmişi</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnAboneSil">
+         <property name="text">
+          <string>Sil</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnAboneTemizle">
+         <property name="text">
+          <string>Temizle</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QLineEdit" name="lineAboneAra">
+       <property name="placeholderText">
+        <string>Plaka veya ad soyada göre ara...</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QTableWidget" name="tableAboneler">
+       <property name="editTriggers">
+        <set>QAbstractItemView::NoEditTriggers</set>
+       </property>
+       <property name="alternatingRowColors">
+        <bool>true</bool>
+       </property>
+       <property name="selectionMode">
+        <enum>QAbstractItemView::SingleSelection</enum>
+       </property>
+       <property name="selectionBehavior">
+        <enum>QAbstractItemView::SelectRows</enum>
+       </property>
+       <property name="sortingEnabled">
+        <bool>false</bool>
+       </property>
+       <property name="columnCount">
+        <number>7</number>
+       </property>
+       <attribute name="horizontalHeaderStretchLastSection">
+        <bool>false</bool>
+       </attribute>
+       <column>
+        <property name="text">
+         <string>Ad Soyad</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Telefon</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Plaka</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Abonelik Türü</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Başlangıç Tarihi</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Bitiş Tarihi</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Durum</string>
+        </property>
+       </column>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

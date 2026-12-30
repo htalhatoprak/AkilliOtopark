@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ParkAlani</class>
+ <widget class="QWidget" name="ParkAlani">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1074</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QPushButton#btnTumParklar {
+    background-color: #334155;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font: bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton#btnTumParklar:hover {
+    background-color: #1E293B;
+}
+
+QPushButton#btnTumParklar:checked {
+    background-color: #0F172A;
+    border: 3px solid white;
+}
+
+
+QPushButton#btnBosParklar {
+    background-color: #22C55E;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font: bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton#btnBosParklar:hover {
+    background-color: #16A34A;
+}
+
+QPushButton#btnBosParklar:checked {
+    background-color: #15803D;
+    border: 3px solid white;
+}
+
+
+QPushButton#btnDoluParklar {
+    background-color: #ff0000;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font: bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton#btnDoluParklar:hover {
+    background-color: #810000;
+}
+
+QPushButton#btnDoluParklar:checked {
+    background-color: #610000;
+    border: 3px solid white;
+}
+
+
+QPushButton#btnRezerveParklar {
+    background-color: #EAB308;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font: bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton#btnRezerveParklar:hover {
+    background-color: #CA8A04;
+}
+
+QPushButton#btnRezerveParklar:checked {
+    background-color: #A16207;
+    border: 3px solid white;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <property name="spacing">
+      <number>15</number>
+     </property>
+     <property name="leftMargin">
+      <number>20</number>
+     </property>
+     <property name="topMargin">
+      <number>20</number>
+     </property>
+     <property name="rightMargin">
+      <number>20</number>
+     </property>
+     <property name="bottomMargin">
+      <number>20</number>
+     </property>
+     <item>
+      <widget class="QLabel" name="labelBaslik">
+       <property name="font">
+        <font>
+         <pointsize>18</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="text">
+        <string>Canlı Park Alanı</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="frameParkAlanlari">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>400</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QFrame {
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+}</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Raised</enum>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_3">
+        <item>
+         <widget class="QTabWidget" name="tabWidget">
+          <property name="styleSheet">
+           <string notr="true">QTabBar::tab {
+    background-color: #E2E8F0;
+    color: #334155;
+    padding: 8px 20px;
+    min-width: 65px;;
+    margin-right: 4px;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+QTabBar::tab:selected {
+    background-color: #1E293B;
+    color: white;
+    font-weight: bold;
+}</string>
+          </property>
+          <property name="currentIndex">
+           <number>0</number>
+          </property>
+          <widget class="QWidget" name="tabA">
+           <attribute name="title">
+            <string>A Blok</string>
+           </attribute>
+           <layout class="QVBoxLayout" name="verticalLayout_4">
+            <item>
+             <widget class="QLabel" name="labelABlok">
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="minimumSize">
+               <size>
+                <width>0</width>
+                <height>35</height>
+               </size>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>13</pointsize>
+                <weight>75</weight>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="text">
+               <string>A BLOĞU</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <layout class="QGridLayout" name="gridParkYerleriA">
+              <property name="leftMargin">
+               <number>20</number>
+              </property>
+              <property name="topMargin">
+               <number>20</number>
+              </property>
+              <property name="rightMargin">
+               <number>20</number>
+              </property>
+              <property name="bottomMargin">
+               <number>20</number>
+              </property>
+              <property name="spacing">
+               <number>15</number>
+              </property>
+             </layout>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="tabB">
+           <attribute name="title">
+            <string>B Blok</string>
+           </attribute>
+           <layout class="QVBoxLayout" name="verticalLayout_5">
+            <item>
+             <widget class="QLabel" name="labelBBlok">
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="minimumSize">
+               <size>
+                <width>0</width>
+                <height>35</height>
+               </size>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>13</pointsize>
+                <weight>75</weight>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="text">
+               <string>B BLOĞU</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <layout class="QGridLayout" name="gridParkYerleriB">
+              <property name="leftMargin">
+               <number>20</number>
+              </property>
+              <property name="topMargin">
+               <number>20</number>
+              </property>
+              <property name="rightMargin">
+               <number>20</number>
+              </property>
+              <property name="bottomMargin">
+               <number>20</number>
+              </property>
+              <property name="spacing">
+               <number>15</number>
+              </property>
+             </layout>
+            </item>
+           </layout>
+          </widget>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="labelParkDurumu">
+       <property name="font">
+        <font>
+         <pointsize>11</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    color: #475569;
+    background-color: #E2E8F0;
+    border-radius: 8px;
+    padding: 10px;
+}</string>
+       </property>
+       <property name="text">
+        <string>&lt;span style=&quot;color:#22C55E;&quot;&gt;● Boş&lt;/span&gt;
+&amp;nbsp;&amp;nbsp;
+&lt;span style=&quot;color:#EF4444;&quot;&gt;● Dolu&lt;/span&gt;
+&amp;nbsp;&amp;nbsp;
+&lt;span style=&quot;color:#EAB308;&quot;&gt;● Rezerve&lt;/span&gt;</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="labelParkBilgisi">
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel {
+    color: #1E293B;
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}</string>
+       </property>
+       <property name="text">
+        <string>Toplam Park Yeri: 60     Boş: 40     Dolu: 20</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <layout class="QHBoxLayout" name="horizontalLayout">
+       <item>
+        <widget class="QPushButton" name="btnTumParklar">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>Tüm Park Yerleri</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnBosParklar">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">
+</string>
+         </property>
+         <property name="text">
+          <string>Boş Park Yerleri</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnDoluParklar">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>Dolu Park Yerleri</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnRezerveParklar">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Rezerve Park Yerleri</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
