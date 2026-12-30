@@ -9,6 +9,7 @@ from ui.mesajlar import bilgi, uyari
 class SiralanabilirTabloItem(QTableWidgetItem):
     def __init__(self, metin, siralama_degeri):
         super().__init__(str(metin))
+        self.setTextAlignment(Qt.AlignCenter)
         self.siralama_degeri = siralama_degeri
 
     def __lt__(self, other):
@@ -30,7 +31,8 @@ class GecmisController:
 
         self.tablo.horizontalHeader().setSectionResizeMode(QHeaderView.Stretch)
         for sutun in (4, 5):
-            self.tablo.horizontalHeader().setSectionResizeMode(sutun, QHeaderView.ResizeToContents)
+            self.tablo.horizontalHeader().setSectionResizeMode(sutun, QHeaderView.Fixed)
+            self.tablo.setColumnWidth(sutun, 180)
         self.tablo.horizontalHeader().setFixedHeight(40)
         self.tablo.verticalHeader().setDefaultSectionSize(36)
         self.tablo.verticalHeader().setVisible(False)

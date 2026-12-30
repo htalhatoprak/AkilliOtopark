@@ -45,6 +45,9 @@ class AracController:
         return [arac.plaka, arac.arac_sahibi, arac.arac_turu, arac.park_yeri,
                 zaman_metni(arac.giris_saati), arac.DURUM]
 
+    def durumuOrtala(self, satir):
+        self.tablo.item(satir, 5).setTextAlignment(Qt.AlignCenter)
+
     def yukle(self, araclar):
         for arac in araclar:
             self.listeyeEkle(arac)
@@ -53,6 +56,7 @@ class AracController:
     def listeyeEkle(self, arac):
         self.araclar.append(arac)
         satir_ekle(self.tablo, self.satirBilgileri(arac))
+        self.durumuOrtala(self.tablo.rowCount() - 1)
         self.aramaUygula()
 
     def listedenCikar(self, satir):
@@ -210,6 +214,7 @@ class AracController:
 
         self.araclar[satir] = yeni
         satiri_yaz(self.tablo, satir, self.satirBilgileri(yeni))
+        self.durumuOrtala(satir)
         self.aramaUygula()
         self.bosParkYerleriniGetir()
         return True
